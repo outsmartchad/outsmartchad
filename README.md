@@ -1,10 +1,10 @@
-I run frontier open-weight models locally on my DGX Spark cluster and publish recipes.
+Building [OpenDeaf](https://opendeaf.ai) — open-weights foundation models for 3D sign language.
 
-I build consumer products, and onchain trading tools.
+I train and run open-weight models locally on my DGX Spark cluster, and build consumer apps and onchain tools.
 
 ## Projects
 
-- **[OpenDeaf](https://opendeaf.ai)** — Open-weights foundation model family that turns text, voice, and documents into continuous 3D sign-language video. Starting with Hong Kong Sign Language (HKSL).
+- **[OpenDeaf](https://opendeaf.ai)** — Open-weights foundation model family for real-time 3D sign language generation, turning text, speech, and documents into continuous 3D signing. Starting with Hong Kong Sign Language (HKSL): a **588 MB** 100% offline iPhone & Apple Silicon edge model (`OpenDeaf1-0.8B`) plus 4B/35B translation models for apps and institutions. [Source](https://github.com/OpenDeaf/opendeaf) · [Models](https://huggingface.co/OpenDeaf)
 - **[321GoShoot](https://apps.apple.com/us/app/321goshoot/id6762259024)** — Beyblade battle, community & tournament app. Built end-to-end and shipped to the App Store and [Google Play](https://play.google.com/store/apps/details?id=app.goshoot.android). **30k+ users.** tournaments, battle sessions, leaderboards, clubs, community plaza, real-time chat, and a Maps shop-finder.
 - **[onchain-dex-cli](https://github.com/outsmartchad/onchain-dex-cli)** — CLI for trading on Solana. 18 DEX adapters, 12 SWQoS TX landing processors. Buy, sell, LP, snipe, create pools, launch coins from your terminal. **550+ stars**
 
